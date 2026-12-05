@@ -1,0 +1,130 @@
+﻿
+        [TestMethod]
+        public void EvenNumber()
+        {
+            //Arrange (pre conditions)
+            EvenNumberGenerator evenNumberGenerator = new EvenNumberGenerator();         
+          
+            //Act (test steps)
+            int number = evenNumberGenerator.getEven();
+
+            //Assert
+            Assert.IsTrue(number % 2 == 0);
+        }
+        
+        [TestMethod]
+        public void EndsWithTwo()
+        {
+            //Arrange (pre conditions)
+            NumberGenerator numberGenerator = new NumberGenerator();
+
+            //Act (test steps)
+            int someNumber = numberGenerator.GetNumber();
+
+            //Assert
+            Assert.IsTrue(someNumber.ToString().EndsWith("2"));
+        }
+
+        [TestMethod]
+        public void GreaterThan9()
+        {
+            //Arrange (pre conditions)
+            NumberGenerator numberGenerator = new NumberGenerator();
+
+            //Act (test steps)
+            int someNumber = numberGenerator.GetNumber();
+
+            //Assert
+            Assert.IsTrue(someNumber>9);
+        }
+
+        [TestMethod]
+        public void LessThan100()
+        {
+            //Arrange (pre conditions)
+            NumberGenerator numberGenerator = new NumberGenerator();
+
+            //Act (test steps)
+            int someNumber = numberGenerator.GetNumber();
+                          
+            //Assert
+            Assert.IsTrue(someNumber < 100);
+        }
+
+        [TestMethod]
+        public void SumOfBothDigitsIsEqualTo6()
+        {
+            //Arrange (pre conditions)
+            NumberGenerator numberGenerator = new NumberGenerator();
+
+            //Act (test steps)
+            int someNumber = numberGenerator.GetNumber();
+            string firstDigitString = someNumber.ToString().Substring(0, 1);
+            string secondDigitString = someNumber.ToString().Substring(1, 1);
+            int firstDigit = System.Int32.Parse(firstDigitString);
+            int secondDigit = System.Int32.Parse(secondDigitString);
+
+            //Assert
+            Assert.IsTrue(6 == firstDigit+ secondDigit);
+        }
+
+        [TestMethod]
+        public void SumOfBothDigitsEquals6()
+        {
+            //Arrange (Pre-conditions)
+            NumberGenerator numberGenerator = new NumberGenerator();
+
+            //Act (Steps)
+            int number = numberGenerator.GetNumber();
+            int FirstDigit = number / 10;
+            int SecondDigit = number - (FirstDigit * 10);
+
+            //Assert (Post-Conditions)
+            Assert.IsTrue( FirstDigit + SecondDigit == 6);
+        }
+
+
+        [TestMethod]
+        public void SumOfBothDigitsEquals6()
+        {
+            //Arrange
+            NumberGenerator numberGenerator = new NumberGenerator();
+
+            //Act
+            string  _number = _numberGenerator.Generate().ToString();
+
+            int val1 =Convert.ToInt32( char.GetNumericValue(_number[0]));
+            int val2 = Convert.ToInt32(char.GetNumericValue(_number[1]));
+
+            Assert.IsTrue((val1+ val2) == 6);
+        }
+
+        //Assert.ThrowsException<Exception>(() => sprint.addDurationInWeeks(duration));
+
+
+
+        [TestMethod]
+        public void TestNumberGenerator()
+        {
+            // Arrange 
+            NumberGenerator generator = new NumberGenerator();
+
+            // Act 
+            int number = generator.GetNumber();
+            int first = number / 10;
+            int last = number % 10;
+
+
+            // Assert 
+            Assert.IsTrue(first + last == 6);
+            Assert.IsTrue(number < 100);
+            Assert.IsTrue(number > 9);
+            Assert.IsTrue(number.ToString().EndsWith("2"));
+            Assert.IsTrue(number % 2 == 0);
+
+
+            //Assert with Linq
+            var arrayOfDigits = result.ToString().Select(t => int.Parse(t.ToString()));
+            Assert.AreEqual(6, arrayOfDigits.Sum());
+
+        }

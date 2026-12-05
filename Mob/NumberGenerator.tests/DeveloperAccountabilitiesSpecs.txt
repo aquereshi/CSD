@@ -1,0 +1,44 @@
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System;
+
+namespace MobProgramming
+{
+    [TestClass]
+    public class DeveloperAccountabilitiesSpecs
+    {
+        [TestMethod]
+        public void OnlyDevelopersCreateTheSprintPlan()
+        {
+        }
+
+        [TestMethod]
+        public void OnlyDevelopersChangeTheSprintPlan()
+        {
+        }
+
+        [TestMethod]
+        public void OnlyDevelopersAttendTheDailyScrum()
+        {
+        }
+
+        [TestMethod]
+        public void CanSpeakDirectlyToUsers()
+        {
+        }
+
+        [TestMethod]
+        public void CanDefineDefintionOfDone()
+        {
+        }
+
+        [TestMethod]
+        public void CrossFunctional()
+        {
+        }
+
+        [TestMethod]
+        public void CanOnlyBeOn1ProductTeam()
+        {
+        }
+    }
+}

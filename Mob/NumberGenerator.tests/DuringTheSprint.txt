@@ -1,0 +1,39 @@
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System;
+
+namespace MobProgramming
+{
+    [TestClass]
+    public class DuringTheSprint
+    {
+        [TestMethod]
+        public void NoChangesThatEndangersSprintGoal()
+        {
+
+        }
+
+        [TestMethod]
+        public void DefinitionOfDoneDoesNotChange()
+        {
+
+        }
+
+        [TestMethod]
+        public void ScopeIsNotFixed()
+        {
+
+        }
+
+        [TestMethod]
+        public void IncrementResultsWhenBacklogItemMeetDefinitionOfDone()
+        {
+
+        }
+
+        [TestMethod]
+        public void ProductOwnerCancelsSprintIfSprintGoalBecomesObsolete()
+        {
+
+        }
+    }
+}
