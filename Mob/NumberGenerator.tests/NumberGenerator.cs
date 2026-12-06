@@ -2,10 +2,10 @@
 {
     internal class NumberGenerator
     {
-        //This method returns an even integer
-        internal int Generate()
+        //This method returns an integer
+        public int Generate()
         {
-            return 2;
+            return 12;
         }
     }
 }

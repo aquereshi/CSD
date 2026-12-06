@@ -28,10 +28,23 @@ namespace MobProgramming
 
             //Act = Test Steps
             int number = numberGenerator.Generate();
-            //int numberOfDigits= number.ToString().Length;
 
             //Assert = Post Conditions
             Assert.IsTrue(number.ToString().EndsWith("2"));    
+        }
+
+
+        [TestMethod]
+        public void TestMethod3()
+        {
+            //Arrange = Pre Conditions
+            NumberGenerator numberGenerator = new NumberGenerator();  //creating, constructing or instantiating
+
+            //Act = Test Steps
+            int number = numberGenerator.Generate();
+
+            //Assert = Post Conditions
+            Assert.IsTrue(number > 9);
         }
     }
 
