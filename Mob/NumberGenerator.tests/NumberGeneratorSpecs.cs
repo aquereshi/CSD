@@ -1,4 +1,5 @@
 ﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System;
 
 namespace MobProgramming
 {
@@ -17,5 +18,22 @@ namespace MobProgramming
             //Assert = Post Conditions
             Assert.IsTrue(number % 2 == 0);
         }
+
+
+        [TestMethod]
+        public void TestMethod2()
+        {
+            //Arrange = Pre Conditions
+            NumberGenerator numberGenerator = new NumberGenerator();  //creating, constructing or instantiating
+
+            //Act = Test Steps
+            int number = numberGenerator.Generate();
+            //int numberOfDigits= number.ToString().Length;
+
+            //Assert = Post Conditions
+            Assert.IsTrue(number.ToString().EndsWith("2"));    
+        }
     }
+
+
 }

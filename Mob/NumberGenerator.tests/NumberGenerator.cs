@@ -5,7 +5,7 @@
         //This method returns an even integer
         internal int Generate()
         {
-            return 0;
+            return 2;
         }
     }
 }
