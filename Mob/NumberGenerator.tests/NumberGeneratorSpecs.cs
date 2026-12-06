@@ -7,7 +7,7 @@ namespace MobProgramming
     public class NumberGeneratorSpecs
     {
         [TestMethod]
-        public void TestMethod()
+        public void EvenNumber()
         {
             //Arrange = Pre Conditions
             NumberGenerator numberGenerator = new NumberGenerator();  //creating, constructing or instantiating
@@ -21,7 +21,7 @@ namespace MobProgramming
 
 
         [TestMethod]
-        public void TestMethod2()
+        public void EndsIn2()
         {
             //Arrange = Pre Conditions
             NumberGenerator numberGenerator = new NumberGenerator();  //creating, constructing or instantiating
@@ -35,7 +35,7 @@ namespace MobProgramming
 
 
         [TestMethod]
-        public void TestMethod3()
+        public void GreaterThan9()
         {
             //Arrange = Pre Conditions
             NumberGenerator numberGenerator = new NumberGenerator();  //creating, constructing or instantiating
@@ -45,6 +45,20 @@ namespace MobProgramming
 
             //Assert = Post Conditions
             Assert.IsTrue(number > 9);
+        }
+
+
+        [TestMethod]
+        public void LessThan100()
+        {
+            //Arrange = Pre Conditions
+            NumberGenerator numberGenerator = new NumberGenerator();  //creating, constructing or instantiating
+
+            //Act = Test Steps
+            int number = numberGenerator.Generate();
+
+            //Assert = Post Conditions
+            Assert.IsTrue(number < 100);
         }
     }
 
