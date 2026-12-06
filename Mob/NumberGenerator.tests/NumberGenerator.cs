@@ -4,7 +4,7 @@ namespace MobProgramming
 {
     internal class NumberGenerator
     {
-        internal int GetANumber()
+        internal int GetNumber()
         {
             return 42;
         }

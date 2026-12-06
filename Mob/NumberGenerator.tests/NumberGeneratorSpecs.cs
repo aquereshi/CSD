@@ -10,10 +10,10 @@ namespace MobProgramming
         public void EvenNumber()
         {
             //Arrange (pre conditions)
-            EvenNumberGenerator evenNumberGenerator = new EvenNumberGenerator();
+            NumberGenerator numberGenerator = new NumberGenerator();
 
             //Act (test steps)
-            int number = evenNumberGenerator.getEven();
+            int number = numberGenerator.GetNumber();
 
             //Assert
             Assert.IsTrue(number % 2 == 0);
