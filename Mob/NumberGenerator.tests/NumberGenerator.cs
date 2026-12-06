@@ -2,10 +2,9 @@
 {
     internal class NumberGenerator
     {
-        //This method returns an integer
         public int Generate()
         {
-            return 24;
+            return 42;
         }
     }
 }

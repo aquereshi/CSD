@@ -20,18 +20,18 @@ namespace MobProgramming
         }
 
 
-        //[TestMethod]
-        //public void EndsIn2()
-        //{
-        //    //Arrange = Pre Conditions
-        //    NumberGenerator numberGenerator = new NumberGenerator();  //creating, constructing or instantiating
+        [TestMethod]
+        public void EndsIn2()
+        {
+            //Arrange = Pre Conditions
+            NumberGenerator numberGenerator = new NumberGenerator();  //creating, constructing or instantiating
 
-        //    //Act = Test Steps
-        //    int number = numberGenerator.Generate();
+            //Act = Test Steps
+            int number = numberGenerator.Generate();
 
-        //    //Assert = Post Conditions
-        //    Assert.IsTrue(number.ToString().EndsWith("2"));    
-        //}
+            //Assert = Post Conditions
+            Assert.IsTrue(number.ToString().EndsWith("2"));
+        }
 
 
         [TestMethod]
