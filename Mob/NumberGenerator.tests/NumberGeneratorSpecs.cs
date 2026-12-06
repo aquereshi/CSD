@@ -60,6 +60,21 @@ namespace MobProgramming
             //Assert = Post Conditions
             Assert.IsTrue(number < 100);
         }
+
+        [TestMethod]
+        public void SumOfBothDigitsIs6()
+        {
+            //Arrange = Pre Conditions
+            NumberGenerator numberGenerator = new NumberGenerator();  
+
+            //Act = Test Steps
+            int number = numberGenerator.Generate();
+            int firstDigit = number / 10;
+            int secondDigit = number % 10;
+
+            //Assert = Post Conditions
+            Assert.IsTrue(firstDigit + secondDigit == 6);
+        }
     }
 
 

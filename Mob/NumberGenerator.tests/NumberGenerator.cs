@@ -5,7 +5,7 @@
         //This method returns an integer
         public int Generate()
         {
-            return 12;
+            return 24;
         }
     }
 }
